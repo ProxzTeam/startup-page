@@ -1,0 +1,122 @@
+.precios {
+    margin-bottom: 100px;
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+
+        .plan {
+            background: var(--card-bg);
+            border-radius: 5px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            border: 1px solid var(--card-border);
+            transition: .3s ease all;
+
+            &.destacado {
+                background: var(--azul-secundario);
+                color: #fff;
+
+                .precio span {
+                    color: rgba(255, 255, 255, 0.5);
+                }
+            }
+
+            &:hover {
+                border: 1px solid var(--azul-primario);
+            }
+
+            .nombre {
+                font-size: clamp(1.5rem, 2.2vw, 2rem);
+                font-weight: 700;
+            }
+
+            .precio {
+                font-size: clamp(1.5rem, 2.2vw, 2rem);
+                font-weight: 700;
+
+                span {
+                    font-size: 16px;
+                    font-weight: 400;
+                    color: rgba(0, 0, 0, 0.5);
+                }
+            }
+
+            .descripcion {
+                line-height: 150%;
+            }
+
+            .lista {
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                li {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                    .icono {
+                        align-items: center;
+                        color: var(--azul-primario);
+
+
+                    }
+                }
+            }
+
+        }
+    }
+
+    body.dark & {
+        .grid {
+            .plan {
+                .precio {
+                    span {
+                        color: rgba(219, 231, 255, 0.75);
+                    }
+                }
+            }
+        }
+    }
+
+    @media screen and (max-width: 992px) {
+        & {
+            margin-bottom: 20px;
+
+            .grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+    }
+
+    @media screen and (max-width: 768px) {
+        & {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+
+                .plan {
+                    padding: 16px;
+                    gap: 20px;
+                }
+            }
+        }
+
+    }
+
+    @media screen and (max-width: 576px) {
+        & {
+            .grid {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+
+    }
+
+}

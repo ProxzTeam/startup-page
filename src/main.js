@@ -1,0 +1,12 @@
+import "./css/normalize.css";
+import "./css/estilos.css";
+import "./css/variables.css";
+import "./css/header.css";
+import "./css/hero.css";
+import "./css/caracteristicas.css";
+import "./css/precios.css";
+import "./css/footer.css";
+import "./js/video.js";
+import "./js/slideshow.js";
+import "./js/features-tabs.js";
+import "./js/theme.js";
