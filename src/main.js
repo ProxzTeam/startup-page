@@ -10,3 +10,4 @@ import "./js/video.js";
 import "./js/slideshow.js";
 import "./js/features-tabs.js";
 import "./js/theme.js";
+import "./js/language.js";
